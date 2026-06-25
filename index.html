@@ -7,67 +7,69 @@
 <link rel="stylesheet" href="style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-                <div class="brand">MUR</div>
-<div class="container">
+  <div class="brand">MUR</div>
 
+  <div class="container">
     <div class="weather-card">
 
-        <h1>Weather App</h1>
+      <h1><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i> Weather App</h1>
 
-        <div class="search-box">
-            <input type="text" id="cityInput" placeholder="Enter City Name">
-            <button id="searchBtn">Search</button>
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter City Name">
+        <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <button class="location-btn" onclick="getCurrentLocation()">
+        <i class="fa-solid fa-location-crosshairs"></i> Use My Location
+      </button>
+
+      <div class="weather-info">
+
+        <h2 id="cityName">Search a city</h2>
+
+        <div class="weather-icon-wrap">
+          <div id="weatherIconCustom" class="weather-icon-svg"></div>
         </div>
 
-        <button class="location-btn" onclick="getCurrentLocation()">
-            📍 Use My Location
-        </button>
+        <h1 id="temperature">--°C</h1>
 
-        <div class="weather-info">
+        <p id="condition">Weather Condition</p>
 
-            <h2 id="cityName">Search a city</h2>
+        <div class="details">
 
-            <img id="weatherIcon" src="" alt="">
+          <div class="detail">
+            <i class="fa-solid fa-droplet detail-icon" aria-hidden="true"></i>
+            <span>Humidity</span>
+            <h3 id="humidity">--%</h3>
+          </div>
 
-            <h1 id="temperature">--°C</h1>
+          <div class="detail">
+            <i class="fa-solid fa-wind detail-icon" aria-hidden="true"></i>
+            <span>Wind</span>
+            <h3 id="wind">-- km/h</h3>
+          </div>
 
-            <p id="condition">Weather Condition</p>
+          <div class="detail">
+            <i class="fa-solid fa-temperature-half detail-icon" aria-hidden="true"></i>
+            <span>Feels Like</span>
+            <h3 id="feelslike">--°C</h3>
+          </div>
 
-            <div class="details">
-
-                <div class="detail">
-                    <span>Humidity</span>
-                    <h3 id="humidity">--%</h3>
-                </div>
-
-                <div class="detail">
-                    <span>Wind</span>
-                    <h3 id="wind">-- km/h</h3>
-                </div>
-
-                <div class="detail">
-                    <span>Feels Like</span>
-                    <h3 id="feelslike">--°C</h3>
-                </div>
-
-                <div class="detail">
-                    <span>UV Index</span>
-                    <h3 id="uv">--</h3>
-                </div>
-
-
-            </div>
+          <div class="detail">
+            <i class="fa-solid fa-sun detail-icon" aria-hidden="true"></i>
+            <span>UV Index</span>
+            <h3 id="uv">--</h3>
+          </div>
 
         </div>
-
+      </div>
     </div>
+  </div>
 
-</div>
-
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
